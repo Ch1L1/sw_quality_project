@@ -1,7 +1,7 @@
 ---
 
 # ARK Invest Tracker  
-
+(Group project of 6 people) 
 A desktop app to automate ARK Invest ETF tracking for a stock advisory company. It downloads, compares, and reports portfolio changes via email.  
 ## Design 
 - View the Figma design for this project [here](https://www.figma.com/design/ujG1gxL5jD8Fb4NKJ3H4vQ/Event-Storming-(Community)?node-id=38-3558&t=SKj41siUHpNfJROf-1).
